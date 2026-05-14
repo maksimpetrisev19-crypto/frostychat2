@@ -1,0 +1,3 @@
+{
+    "text": "const express = require('express');\r\nconst app = express();\r\napp.use(express.json());\r\napp.use(express.static('.'));\r\n\r\nlet messages = [];\r\n\r\napp.get('\/messages', (req, res) => {\r\n    res.json(messages.slice(-50));\r\n});\r\n\r\napp.post('\/messages', (req, res) => {\r\n    messages.push(req.body);\r\n    res.json({ok: true});\r\n});\r\n\r\napp.listen(3000, () => console.log('\u0421\u0435\u0440\u0432\u0435\u0440 \u0437\u0430\u043f\u0443\u0449\u0435\u043d!'));"
+}

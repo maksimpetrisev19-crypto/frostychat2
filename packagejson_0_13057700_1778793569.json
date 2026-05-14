@@ -1,0 +1,3 @@
+{
+    "text": "{\r\n  \"name\": \"frostychat\",\r\n  \"scripts\": { \"start\": \"node server.js\" },\r\n  \"dependencies\": { \"express\": \"^4.18.2\" }\r\n}"
+}
